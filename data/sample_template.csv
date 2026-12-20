@@ -1,0 +1,3 @@
+﻿id,takenAt,medName,dose,reasons,tempC,trigger,severity,note,intervalHoursFromPrev
+sample-001,2026-12-01T08:00:00+08:00,抗組織胺,1 顆,運動前預防,16,吹風,1,【範例】晨跑前 30 分鐘預防性服用，全程未發作,
+sample-002,2026-12-02T22:15:00+08:00,抗組織胺,1 顆,癢得受不了,14,溫差,4,【範例】洗澡出來遇冷空氣手臂與大腿起紅疹發癢,38.25
