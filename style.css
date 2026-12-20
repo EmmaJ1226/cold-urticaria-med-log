@@ -200,13 +200,23 @@ code {
   box-shadow: var(--shadow-sm);
 }
 
-/* Hero Check-in */
+/* Top Two-Column Workspace */
+.top-workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(290px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+/* Hero Check-in (Desktop right column sticky / Mobile top) */
 .hero-checkin {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  background: linear-gradient(135deg, #ffffff 0%, #edf7f6 100%);
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  position: sticky;
+  top: 16px;
+  background: linear-gradient(155deg, #ffffff 0%, #edf7f6 100%);
   border-color: #cde6e2;
   box-shadow: var(--shadow-md);
 }
@@ -218,11 +228,12 @@ code {
 }
 
 .hero-status-value {
-  font-size: 1.85rem;
+  font-size: 2rem;
   font-weight: 800;
   color: var(--primary);
   letter-spacing: -0.02em;
-  margin: 2px 0;
+  margin: 4px 0 6px;
+  line-height: 1.2;
 }
 
 .hero-status-sub {
@@ -233,16 +244,19 @@ code {
 .hero-checkin-controls {
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: stretch;
   gap: 10px;
-  flex-shrink: 0;
+}
+
+.hero-checkin-controls .btn-hero {
+  width: 100%;
 }
 
 .quick-reason-group {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  justify-content: flex-end;
+  justify-content: flex-start;
 }
 
 .chip {
@@ -1284,7 +1298,16 @@ code {
 }
 
 /* Responsive */
-@media (max-width: 960px) {
+@media (max-width: 959px) {
+  .top-workspace-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-checkin {
+    order: -1;
+    position: static;
+  }
+
   .kpi-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }

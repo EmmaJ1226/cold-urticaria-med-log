@@ -37,8 +37,10 @@
       </div>
     </header>
 
-    <!-- 手動新增 / 編輯紀錄表單（置頂主操作區） -->
-    <section class="card form-card" id="record-form-section" aria-label="新增或編輯用藥紀錄">
+    <!-- 頂部雙欄工作區：桌面左表單／右距上次服藥；手機距上次服藥置頂 -->
+    <div class="top-workspace-grid">
+      <!-- 手動新增 / 編輯紀錄表單 -->
+      <section class="card form-card" id="record-form-section" aria-label="新增或編輯用藥紀錄">
       <div class="card-head-inline">
         <h2 id="form-title">手動新增／補登紀錄</h2>
         <button type="button" id="btn-cancel-edit" class="btn btn-ghost btn-sm" hidden>取消編輯</button>
@@ -176,6 +178,7 @@
         </button>
       </div>
     </section>
+    </div>
 
     <!-- 統計儀表板 -->
     <section class="section-block" aria-label="用藥週期統計儀表板">
